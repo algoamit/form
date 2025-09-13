@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>B.Tech CSE Student Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>B.Tech CSE Student Registration Form</h2>
+
+    <form>
+      <!-- Personal Information -->
+      <div class="form-section">
+        <h3>Personal Information</h3>
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" required />
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" required />
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <select id="gender" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="photo">Upload Photo</label>
+          <input type="file" id="photo" accept="image/*" />
+        </div>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="form-section">
+        <h3>Contact Details</h3>
+
+        <div class="form-group">
+          <label for="email">Email ID</label>
+          <input type="email" id="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Mobile Number</label>
+          <input type="tel" id="phone" required />
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address</label>
+          <textarea id="address" rows="3" required></textarea>
+        </div>
+      </div>
+
+      <!-- Academic Information -->
+      <div class="form-section">
+        <h3>Academic Information</h3>
+
+        <div class="form-group">
+          <label for="rollNo">University Roll No</label>
+          <input type="text" id="rollNo" required />
+        </div>
+
+        <div class="form-group">
+          <label for="branch">Branch</label>
+          <select id="branch" required>
+            <option value="">Select</option>
+            <option>Computer Science Engineering</option>
+            <option>Information Technology</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="semester">Current Semester</label>
+          <select id="semester" required>
+            <option value="">Select</option>
+            <option>1st</option>
+            <option>2nd</option>
+            <option>3rd</option>
+            <option>4th</option>
+            <option>5th</option>
+            <option>6th</option>
+            <option>7th</option>
+            <option>8th</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="cgpa">Current CGPA</label>
+          <input type="number" step="0.01" min="0" max="10" id="cgpa" />
+        </div>
+      </div>
+
+      <!-- Technical Skills -->
+      <div class="form-section">
+        <h3>Technical Skills</h3>
+
+        <div class="form-group">
+          <label for="languages">Programming Languages Known</label>
+          <input type="text" id="languages" placeholder="E.g., C++, Python, Java" />
+        </div>
+
+        <div class="form-group">
+          <label for="tools">Tools & Frameworks</label>
+          <input type="text" id="tools" placeholder="E.g., Git, VS Code, React" />
+        </div>
+
+        <div class="form-group">
+          <label for="projects">Projects / GitHub</label>
+          <input type="url" id="projects" placeholder="Link to portfolio or GitHub" />
+        </div>
+      </div>
+
+      <!-- Declaration -->
+      <div class="form-section">
+        <h3>Declaration</h3>
+        <div class="form-group">
+          <label></label>
+          <input type="checkbox" required />
+          I hereby declare that the above information is true to the best of my knowledge.
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <div class="submit-btn">
+        <button type="submit">Submit Form</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
